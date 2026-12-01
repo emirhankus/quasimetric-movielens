@@ -1,0 +1,5 @@
+,HitRate@5 (%),Precision@5 (%),MRR@5 (%)
+"Quasi-Metric d(x,y)",96.17,59.71,79.56
+"Symmetrization d_s(x,y)",91.03,51.38,70.14
+Cosine Distance,91.87,55.49,73.42
+Jaccard Distance,91.18,54.4,72.89
